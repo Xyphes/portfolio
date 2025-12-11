@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+    color-scheme: light;
+
+    --color-bg: 248 250 252;
+    --color-text: 15 23 42;
+
+    --color-primary: 37 99 235;
+    --color-primary-soft: 191 219 254;
+
+    --color-secondary: 14 116 144;
+    --color-tertiary: 180 83 9;
+
+    --color-text-on-primary: 255 255 255;
+
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    @apply bg-[rgb(var(--color-bg))] text-[rgb(var(--color-text))] antialiased;
+    font-family: "Times New Roman", Times, serif;
+}
