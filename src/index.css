@@ -3,18 +3,34 @@
 :root {
     color-scheme: light;
 
-    --color-bg: 248 250 252;
-    --color-text: 15 23 42;
+    --color-bg: 248 250 252;        /* fond clair */
+    --color-text: 15 23 42;         /* texte foncé */
 
-    --color-primary: 37 99 235;
-    --color-primary-soft: 191 219 254;
+    /* couleur primaire par défaut (bleu) */
+    --color-primary: 37 99 235;     /* #2563eb */
+    --color-primary-soft: 191 219 254; /* #bfdbfe */
 
-    --color-secondary: 14 116 144;
-    --color-tertiary: 180 83 9;
+    /* couleur secondaire / helper */
+    --color-secondary: 226 232 240; /* slate-100 */
 
+    /* text color to use on primary backgrounds */
     --color-text-on-primary: 255 255 255;
 
-    font-family: "Times New Roman", Times, serif;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.dark {
+    color-scheme: dark;
+
+    --color-bg: 15 23 42;           /* fond sombre */
+    --color-text: 226 232 240;      /* texte clair */
+
+    --color-primary: 96 165 250;        /* bleu plus doux */
+    --color-primary-soft: 30 64 175;    /* bleu foncé */
+
+    --color-secondary: 15 23 42;
+    --color-text-on-primary: 15 23 42;
+
 }
 
 body {

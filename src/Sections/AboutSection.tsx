@@ -8,18 +8,20 @@ export const AboutSection: React.FC = () => (
             passionate about web development and video games.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
-            <button
-                type="button"
-                className="rounded-full bg-[rgb(var(--color-primary))] px-5 py-2 text-sm font-semibold text-white shadow hover:brightness-110"
+            <a
+                href="/CV_SOMKHIT_Willy_FR&ENG.pdf"
+                download="CV_SOMKHIT_Willy_FR&ENG.pdf"
+                className="inline-flex items-center justify-center rounded-full bg-[rgb(var(--color-primary))] px-5 py-2 text-sm font-semibold text-white shadow hover:brightness-110"
             >
                 Mon CV
-            </button>
-            <button
-                type="button"
-                className="rounded-full bg-[rgb(var(--color-primary-soft))] px-5 py-2 text-sm font-semibold text-[rgb(var(--color-text))] hover:bg-[rgb(var(--color-primary-soft))]/80"
+            </a>
+            <a
+                href="/Lettre-de-recommandation-Willy-Somkhit.pdf"
+                download="Lettre-de-recommandation-Willy-Somkhit.pdf"
+                className="inline-flex items-center justify-center rounded-full bg-[rgb(var(--color-primary-soft))] px-5 py-2 text-sm font-semibold text-[rgb(var(--color-text))] hover:bg-[rgb(var(--color-primary-soft))]/80"
             >
                 Lettre de recommandation
-            </button>
+            </a>
         </div>
     </section>
 )
