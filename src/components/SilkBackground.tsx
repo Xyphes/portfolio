@@ -4,8 +4,8 @@ import { useTheme } from './ThemeProvider'
 
 // Simple blurred gradient background that uses the CSS variables (no external dependency).
 export const SilkBackground: React.FC = () => {
-    // keep hook to ensure we re-render when color changes (primaryColor is a hex string stored in context)
-    const { primaryColor } = useTheme()
+    // keep hook to ensure we re-render when color changes
+    const { primaryColor: _ } = useTheme()
 
     return (
         <div className="fixed inset-0 -z-10 pointer-events-none">

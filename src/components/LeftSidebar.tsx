@@ -20,9 +20,9 @@ export const LeftSidebar: React.FC<Props> = ({ sections, activeSection, onChange
                             Willy <br />
                             Somkhit
                         </h2>
-                        <p className="mt-2 text-sm text-[rgb(var(--color-text))/0.7]">
+                        <h1 className="mt-2 text-sm text-[rgb(var(--color-text))/0.7]">
                             Software Engineer
-                        </p>
+                        </h1>
                     </div>
                     <img
                         src="/images/me.jpg"

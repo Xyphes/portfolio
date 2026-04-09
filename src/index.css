@@ -37,3 +37,13 @@ body {
     @apply bg-[rgb(var(--color-bg))] text-[rgb(var(--color-text))] antialiased;
     font-family: "Times New Roman", Times, serif;
 }
+
+/* Invisible scrollbar */
+.invisible-scroll {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+.invisible-scroll::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, and Opera */
+}
