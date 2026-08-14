@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+    color-scheme: light;
+
+    --color-bg: 248 250 252;        /* fond clair */
+    --color-text: 15 23 42;         /* texte foncé */
+
+    /* couleur primaire par défaut (bleu) */
+    --color-primary: 37 99 235;     /* #2563eb */
+    --color-primary-soft: 191 219 254; /* #bfdbfe */
+
+    /* couleur secondaire / helper */
+    --color-secondary: 226 232 240; /* slate-100 */
+
+    /* text color to use on primary backgrounds */
+    --color-text-on-primary: 255 255 255;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.dark {
+    color-scheme: dark;
+
+    --color-bg: 15 23 42;           /* fond sombre */
+    --color-text: 226 232 240;      /* texte clair */
+
+    --color-primary: 96 165 250;        /* bleu plus doux */
+    --color-primary-soft: 30 64 175;    /* bleu foncé */
+
+    --color-secondary: 15 23 42;
+    --color-text-on-primary: 15 23 42;
+
+}
+
+body {
+    @apply bg-[rgb(var(--color-bg))] text-[rgb(var(--color-text))] antialiased;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Invisible scrollbar */
+.invisible-scroll {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+.invisible-scroll::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, and Opera */
+}

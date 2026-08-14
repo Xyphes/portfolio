@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run build:classic && tsc -b && vite build",
+    "build:classic": "vite build --config versions/classic/vite.config.ts",
     "lint": "eslint .",
     "preview": "vite preview"
   },
