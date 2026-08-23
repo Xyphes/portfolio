@@ -14,8 +14,8 @@ export default defineConfig({
               short_name: 'Somkhit-Willy',
               start_url: '/',
               display: 'standalone',
-              background_color: '#ffffff',
-              theme_color: '#ffffff',
+              background_color: '#0c281f',
+              theme_color: '#0c281f',
               icons: [
                   {
                       src: '/icons/pwa-192x192.png',
